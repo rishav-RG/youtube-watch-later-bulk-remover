@@ -3,12 +3,30 @@
 Bulk remove videos from your YouTube Watch Later playlist directly from the browser console.
 Supports removing a continuous selected range of videos based on playlist indexes after sorting by oldest/newest.
 
+[Script](#script) (at bottom of file)
+
+---
+
+## Problem Facing
+
+YouTube does not currently provide a built-in way to select and remove multiple Watch Later videos at once.
+
+Users typically have to:
+
+- Open the 3-dot menu
+- Click "Remove from Watch later"
+- Repeat the process manually for every video
+
+This becomes frustrating for large playlists.
+
+Since browser UI interactions are ultimately JavaScript events, the same actions can be automated safely through the browser console by programmatically triggering the same click events a user normally performs.
+This script automates that repetitive workflow.
+
 ## Features
 
 - Remove multiple Watch Later videos automatically
 - Remove a continuous range of videos using start/end indexes
 - Delete videos based on playlist order after sorting
-- Supports oldest-first cleanup workflows
 - No external dependencies
 - Runs entirely in your browser
 - Works with oldest-first sorting
@@ -103,7 +121,7 @@ clearInterval(interval)
 
 ---
 
-# remove-watch-later.js
+## Script
 
 ```js
 // Configure range
