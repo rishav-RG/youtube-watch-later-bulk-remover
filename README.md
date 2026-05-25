@@ -108,7 +108,6 @@ Run:
 ```js
 clearInterval(interval)
 ```
-
 ---
 
 ## Notes
@@ -117,11 +116,10 @@ clearInterval(interval)
 * Keep the tab active while running.
 * Removing large playlists may take several minutes.
 
-````
-
 ---
 
 ## Script
+```
 
 ```js
 // Configure range
